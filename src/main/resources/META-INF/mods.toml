@@ -1,0 +1,44 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="followeraddon"
+version="1.0.0"
+displayName="MCA Gun Follower Addon"
+description='''Seguidores editables con MCA compatibles con MrCrayfish Gun Mod y Curios.'''
+
+[[dependencies.followeraddon]]
+    modId="forge"
+    mandatory=true
+    versionRange="[36,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.followeraddon]]
+    modId="minecraft"
+    mandatory=true
+    versionRange=""
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.followeraddon]]
+    modId="mca"
+    mandatory=true
+    versionRange="[7.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.followeraddon]]
+    modId="cgm"
+    mandatory=true
+    versionRange="[1.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
+
+[[dependencies.followeraddon]]
+    modId="curios"
+    mandatory=true
+    versionRange="[1.16.5-4.0.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
